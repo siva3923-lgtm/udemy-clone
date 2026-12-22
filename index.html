@@ -2,284 +2,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Udemy - Online Courses</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Online Courses</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <a href="#" class="logo">udemy<span>.</span></a>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">LearnHub</h2>
 
-    <a href="#categories" class="explore">Explore</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
 
-    <form class="search-box" id="searchForm">
-      <button type="submit" aria-label="Search">⌕</button>
-      <input type="search" id="searchInput"
-        placeholder="Search for anything">
-    </form>
+            <input type="text"
+                   placeholder="Search courses..."
+                   class="search">
 
-    <nav class="nav-links">
-      <a href="#courses">Plans & Pricing</a>
-      <a href="#popular">Teach on Udemy</a>
-      <a href="#footer">My learning</a>
-    </nav>
-
-    <div class="nav-actions">
-      <button class="icon-btn" aria-label="Shopping cart">🛒</button>
-      <button class="login">Log in</button>
-      <button class="signup">Sign up</button>
-      <button class="language">◎</button>
-      <button class="mobile-menu" id="menuToggle">☰</button>
-    </div>
-  </header>
-
-  <!-- Category Menu -->
-  <nav class="category-menu" id="categories">
-    <a href="#courses">Development</a>
-    <a href="#courses">Business</a>
-    <a href="#courses">Finance & Accounting</a>
-    <a href="#courses">IT & Software</a>
-    <a href="#courses">Office Productivity</a>
-    <a href="#courses">Personal Development</a>
-    <a href="#courses">Design</a>
-    <a href="#courses">Marketing</a>
-    <a href="#courses">Photography</a>
-  </nav>
-
-  <main>
+            <a href="#" class="login">Login</a>
+            <a href="#" class="signup">Sign Up</a>
+        </nav>
+    </header>
 
     <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <span class="eyebrow">LEARN WITHOUT LIMITS</span>
-        <h1>Unlock Your Potential With Online Learning</h1>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Learn New Skills Online</h1>
+
+            <p>
+                Upgrade your knowledge with expert-led
+                online courses. Learn anytime, anywhere.
+            </p>
+
+            <a href="#courses" class="btn">
+                Explore Courses
+            </a>
+        </div>
+
+        <img src="images/banner.jpg"
+             alt="Online Learning"
+             class="hero-image">
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category">Web Development</div>
+            <div class="category">Python Programming</div>
+            <div class="category">Java Programming</div>
+            <div class="category">UI / UX Design</div>
+            <div class="category">Cloud Computing</div>
+
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses">
+
+        <h2>Popular Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <img src="images/html.jpg"
+                     alt="HTML Course">
+
+                <h3>HTML & CSS for Beginners</h3>
+
+                <p>Instructor: John Smith</p>
+
+                <p class="rating">★★★★★ 4.8</p>
+
+                <h3>₹499</h3>
+
+                <button>Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <img src="images/css.jpg"
+                     alt="CSS Course">
+
+                <h3>Complete CSS Masterclass</h3>
+
+                <p>Instructor: David Miller</p>
+
+                <p class="rating">★★★★★ 4.7</p>
+
+                <h3>₹599</h3>
+
+                <button>Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <img src="images/javascript.jpg"
+                     alt="JavaScript Course">
+
+                <h3>JavaScript Full Course</h3>
+
+                <p>Instructor: Michael Lee</p>
+
+                <p class="rating">★★★★★ 4.9</p>
+
+                <h3>₹699</h3>
+
+                <button>Enroll Now</button>
+            </div>
+
+            <div class="course-card">
+                <img src="images/react.jpg"
+                     alt="React Course">
+
+                <h3>React JS Development</h3>
+
+                <p>Instructor: Sarah Wilson</p>
+
+                <p class="rating">★★★★★ 4.8</p>
+
+                <h3>₹799</h3>
+
+                <button>Enroll Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About LearnHub</h2>
+
         <p>
-          Learn new skills, explore your interests, and achieve
-          your goals with thousands of online courses.
+            LearnHub is an online learning platform
+            that helps students develop technical
+            skills through quality courses.
         </p>
-        <a href="#courses" class="hero-btn">Explore Courses</a>
-      </div>
     </section>
 
-    <!-- Recommended Courses -->
-    <section class="section" id="courses">
-      <div class="section-heading">
-        <div>
-          <h2>Recommended for you</h2>
-          <p>Courses selected to help you achieve your goals.</p>
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>LearnHub</h2>
+
+        <p>Learn today. Lead tomorrow.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#">Privacy Policy</a>
         </div>
-      </div>
 
-      <div class="course-grid" id="recommendedGrid">
+        <p>© 2026 LearnHub. All Rights Reserved.</p>
 
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600"
-               alt="Web development workspace">
-          <div class="course-info">
-            <h3>The Complete Web Development Bootcamp</h3>
-            <p class="instructor">Dr. Angela Yu</p>
-            <div class="rating">4.8 <span>★★★★★</span> <small>(24,560)</small></div>
-            <p class="price">₹499 <del>₹3,499</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
+    </footer>
 
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600"
-               alt="Data analytics dashboard">
-          <div class="course-info">
-            <h3>Data Science and Machine Learning</h3>
-            <p class="instructor">365 Careers</p>
-            <div class="rating">4.7 <span>★★★★★</span> <small>(18,240)</small></div>
-            <p class="price">₹549 <del>₹3,999</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600"
-               alt="Graphic design">
-          <div class="course-info">
-            <h3>Graphic Design Masterclass</h3>
-            <p class="instructor">Design Academy</p>
-            <div class="rating">4.6 <span>★★★★★</span> <small>(12,340)</small></div>
-            <p class="price">₹449 <del>₹2,999</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600"
-               alt="Programming course">
-          <div class="course-info">
-            <h3>Python Programming for Beginners</h3>
-            <p class="instructor">Jose Portilla</p>
-            <div class="rating">4.8 <span>★★★★★</span> <small>(31,500)</small></div>
-            <p class="price">₹399 <del>₹2,499</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Recommended Topics -->
-    <section class="topics-section">
-      <div class="section-heading">
-        <div>
-          <h2>Recommended topics</h2>
-          <p>Choose topics you're interested in learning.</p>
-        </div>
-      </div>
-
-      <div class="topic-input">
-        <input type="text" id="topicInput"
-          placeholder="Suggest a topic (e.g. Artificial Intelligence)">
-        <button id="addTopic">Add topic</button>
-      </div>
-
-      <div class="topic-list" id="topicList">
-        <button class="topic">Web Development</button>
-        <button class="topic">Python</button>
-        <button class="topic">Data Science</button>
-        <button class="topic">Artificial Intelligence</button>
-        <button class="topic">Digital Marketing</button>
-        <button class="topic">UI/UX Design</button>
-        <button class="topic">Cybersecurity</button>
-        <button class="topic">Business</button>
-      </div>
-    </section>
-
-    <!-- Popular Courses -->
-    <section class="section" id="popular">
-      <div class="section-heading">
-        <div>
-          <h2>Popular courses</h2>
-          <p>Explore some of the most loved courses by learners.</p>
-        </div>
-      </div>
-
-      <div class="course-grid">
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
-               alt="Full stack development">
-          <div class="course-info">
-            <h3>Full Stack Web Development</h3>
-            <p class="instructor">Colt Steele</p>
-            <div class="rating">4.9 <span>★★★★★</span> <small>(45,230)</small></div>
-            <p class="price">₹599 <del>₹4,499</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
-               alt="Digital marketing analytics">
-          <div class="course-info">
-            <h3>Digital Marketing Complete Course</h3>
-            <p class="instructor">Phil Ebiner</p>
-            <div class="rating">4.7 <span>★★★★★</span> <small>(28,760)</small></div>
-            <p class="price">₹449 <del>₹3,499</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600"
-               alt="Java programming">
-          <div class="course-info">
-            <h3>Java Programming Masterclass</h3>
-            <p class="instructor">Tim Buchalka</p>
-            <div class="rating">4.8 <span>★★★★★</span> <small>(39,800)</small></div>
-            <p class="price">₹499 <del>₹3,999</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-        <article class="course-card">
-          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600"
-               alt="Computer technology">
-          <div class="course-info">
-            <h3>Complete IT & Software Training</h3>
-            <p class="instructor">Learn Tech</p>
-            <div class="rating">4.6 <span>★★★★★</span> <small>(15,670)</small></div>
-            <p class="price">₹399 <del>₹2,999</del></p>
-            <span class="bestseller">Bestseller</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Learning Banner -->
-    <section class="learning-banner">
-      <div>
-        <h2>Skills that open new doors</h2>
-        <p>Invest in yourself. Learn something new every day.</p>
-      </div>
-      <a href="#courses">Start Learning</a>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer id="footer">
-
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="#" class="logo footer-logo">udemy<span>.</span></a>
-        <p>Learn anytime, anywhere.</p>
-      </div>
-
-      <div class="footer-column">
-        <h4>About Udemy</h4>
-        <a href="#">About us</a>
-        <a href="#">Careers</a>
-        <a href="#">Contact us</a>
-        <a href="#">Blog</a>
-        <a href="#">Investors</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>Discover Udemy</h4>
-        <a href="#">Get the app</a>
-        <a href="#">Teach on Udemy</a>
-        <a href="#">Plans and Pricing</a>
-        <a href="#">Affiliate</a>
-        <a href="#">Help and Support</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>Udemy for Business</h4>
-        <a href="#">Udemy Business</a>
-        <a href="#">Teach on Udemy</a>
-        <a href="#">Get the app</a>
-        <a href="#">About us</a>
-      </div>
-
-      <div class="footer-column">
-        <h4>Legal</h4>
-        <a href="#">Terms</a>
-        <a href="#">Privacy Policy</a>
-        <a href="#">Cookie Settings</a>
-        <a href="#">Accessibility</a>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <a href="#" class="logo footer-logo">udemy<span>.</span></a>
-      <p>© 2026 Udemy Clone. All rights reserved.</p>
-      <button class="language footer-language">◎ English</button>
-    </div>
-
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
